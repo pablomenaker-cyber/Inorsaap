@@ -7,13 +7,13 @@ Aplicación en desarrollo.
 - Node.js
 - Git
 
-## Instalacion
+## Instalación
 
 ```bash
-git clone https://github.com/pablomenaker-cyber/Inorsapp.git
-cd Inorsapp
+git clone https://github.com/pablomenaker-cyber/Inorsaap.git
+cd Inorsaap
 ```
 
 ## Uso
 
-Proximamente.
+Próximamente.
