@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(sw_vers)",
+      "Bash(curl -s https://api.github.com/repos/cli/cli/releases/latest)",
+      "Bash(curl -L -o /tmp/gh_installer.pkg \"https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_macOS_amd64.pkg\" --progress-bar)",
+      "Bash(ls -lh /tmp/gh_installer.pkg 2>&1 && uname -m)",
+      "Bash(curl -L -o /tmp/gh_installer.pkg \"https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_macOS_arm64.pkg\")",
+      "Bash(curl -L -o /tmp/gh_installer.pkg \"https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_macOS_universal.pkg\")",
+      "Bash(gh --version)"
+    ]
+  }
+}
